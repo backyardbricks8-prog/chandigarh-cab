@@ -1,0 +1,6 @@
+{
+  "name": "Chandigarh Cabs",
+  "description": "Sector 17C Dispatch • Local, Airport & North India Outstation Cabs across Tricity, Delhi IGI, Shimla, Manali, Amritsar & Himachal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
